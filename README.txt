@@ -1,0 +1,2 @@
+Currency Quest 3.0
+Extract all files into your static hosting root. For GitHub Pages, upload the contents (not the ZIP) into a repository, then enable Pages from the main branch root. Open the HTTPS site in Chrome/Edge; installation is browser-dependent. The service worker caches the app for offline use after initial loading. Export your V2 progress first, then import via Parent in V3. Data stays in browser storage; no account or cloud sync. All prices fictional.
